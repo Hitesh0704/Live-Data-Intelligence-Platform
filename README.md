@@ -24,7 +24,8 @@ The project demonstrates an automated data pipeline using Python, SQL, and Power
 Open-Meteo API → Python → MySQL Database → Power BI Dashboard
 
 ## Dashboard
-Dashboard screenshots will be added here.
+<img width="1047" height="657" alt="image" src="https://github.com/user-attachments/assets/79de3a8e-3764-4f22-9439-aa68c9817634" />
+
 
 ## Future Improvements
 - Integrate additional data sources.
